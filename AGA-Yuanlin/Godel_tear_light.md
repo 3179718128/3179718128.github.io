@@ -5,15 +5,15 @@
 # 快捷键ctrl+shift+esc **安装指南**（`文件(F)_运行新任务(N)`）
 ### 创建此任务（**✅以系统管理权限✅**）
 
-###  C:\01_home\python-3.14.6-amd64.exe
+###  C:\3179718128.github.io_Git\python-3.14.6-amd64.exe
 - C:\python\python.exe
 
-###  C:\01_home\pycharm-2025.3.6.exe
+###  C:\3179718128.github.io_Git\pycharm-2025.3.6.exe
 - C:\PyCharm\bin\pycharm64.exe（`先关闭应用_打开后是下面这样的页面，先关闭应用！！！`）
 
-- C:\01_home\0\scripts\uninstall-all-users.vbs（`激活残留_确保当前环境变量下没有激活工具的变量信息，可先执行卸载脚本，再进行后面的激活操作，避免激活失败`）
-- C:\01_home\0\scripts\install-current-user.vbs（`双击等待10秒Done_再重新打开！！！输入对应激活码`）
-- C:\01_home\0\Activation_Code\PyCharm.txt（`输入对应激活码`）有效期2099年
+- C:\3179718128.github.io_Git\3179718128.github.io_PyCharm_\scripts\uninstall-all-users.vbs（`激活残留_确保当前环境变量下没有激活工具的变量信息，可先执行卸载脚本，再进行后面的激活操作，避免激活失败`）
+- C:\3179718128.github.io_Git\3179718128.github.io_PyCharm_\scripts\install-current-user.vbs（`双击等待10秒Done_再重新打开！！！输入对应激活码`）
+- C:\3179718128.github.io_Git\3179718128.github.io_PyCharm_\Activation_Code\PyCharm.txt（`输入对应激活码`）有效期2099年
 PyCharm 2025.3.6
 Build #PY-253.33813.30, built on June 2, 2026
 Source revision: 500bc8c40bbd9
