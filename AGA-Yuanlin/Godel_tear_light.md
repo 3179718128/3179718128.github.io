@@ -5,15 +5,15 @@
 # 快捷键ctrl+shift+esc **安装指南**（`文件(F)_运行新任务(N)`）
 ### 创建此任务（**✅以系统管理权限✅**）
 
-###  C:\3179718128.github.io_Git\python-3.14.6-amd64.exe
+###  C:\3179718128.github.io_Git_\python-3.14.6-amd64.exe
 - C:\python\python.exe
 
-###  C:\3179718128.github.io_Git\pycharm-2025.3.6.exe
+###  C:\3179718128.github.io_Git_\pycharm-2025.3.6.exe
 - C:\PyCharm\bin\pycharm64.exe（`先关闭应用_打开后是下面这样的页面，先关闭应用！！！`）
 
-- C:\3179718128.github.io_Git\3179718128.github.io_PyCharm_\scripts\uninstall-all-users.vbs（`激活残留_确保当前环境变量下没有激活工具的变量信息，可先执行卸载脚本，再进行后面的激活操作，避免激活失败`）
-- C:\3179718128.github.io_Git\3179718128.github.io_PyCharm_\scripts\install-current-user.vbs（`双击等待10秒Done_再重新打开！！！输入对应激活码`）
-- C:\3179718128.github.io_Git\3179718128.github.io_PyCharm_\Activation_Code\PyCharm.txt（`输入对应激活码`）有效期2099年
+- C:\3179718128.github.io_Git_\3179718128.github.io_PyCharm_\scripts\uninstall-all-users.vbs（`激活残留_确保当前环境变量下没有激活工具的变量信息，可先执行卸载脚本，再进行后面的激活操作，避免激活失败`）
+- C:\3179718128.github.io_Git_\3179718128.github.io_PyCharm_\scripts\install-current-user.vbs（`双击等待10秒Done_再重新打开！！！输入对应激活码`）
+- C:\3179718128.github.io_Git_\3179718128.github.io_PyCharm_\Activation_Code\PyCharm.txt（`输入对应激活码`）有效期2099年
 PyCharm 2025.3.6
 Build #PY-253.33813.30, built on June 2, 2026
 Source revision: 500bc8c40bbd9
@@ -30,7 +30,7 @@ Cores: 16
 Registry:
   ide.experimental.ui=true
 
-C:\0_01Git\cmd\git.exe
+C:\3179718128.github.io_Git\cmd\git.exe
 
 # ClaudeCode Windows **安装指南**（`https://www.univibe.cc/console/docs/claudecode`）
 ---
@@ -185,7 +185,7 @@ https://3179718128.github.io是网页的家。
 你提到的安装路径很清晰：
 Python 装在 C:\python\python.exe
 PyCharm 装在 C:\PyCharm\bin\pycharm64.exe
-Git 装在 C:\0_01Git\cmd\git.exe
+Git 装在 C:\3179718128.github.io_Git\cmd\git.exe
 这非常好。​ 这意味着你的工具房（scripts）地基已经打好了。
 第三步：把弦歌鲸（Claude Code）请回家
 这是你最激动的部分。咱们用你准备好的 UniVibe​ 方式，但只做最核心的两步，不搞复杂操作。
